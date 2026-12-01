@@ -1,0 +1,30 @@
+{
+  "model": "GFX-50R",
+  "slug": "gfx-50r",
+  "processor": "Unknown",
+  "file": "GXUP0002.DAT",
+  "version": "3.17",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "fdee77287b64f789da8e1b552caa3ccb45f8f2409adafc9e05811932d0871296",
+  "streams": [
+    {
+      "file": "stream_00_0x23025c.bin",
+      "offsetHex": "0x23025c",
+      "wordBits": 32,
+      "baseHex": "0xb71000",
+      "entryHex": "0xd55ab0",
+      "gzName": "stream_00_0x23025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x4b025c.bin",
+      "offsetHex": "0x4b025c",
+      "wordBits": 32,
+      "baseHex": "0x1664000",
+      "entryHex": "0x1670fe0",
+      "gzName": "stream_01_0x4b025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
